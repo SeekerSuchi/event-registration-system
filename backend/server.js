@@ -66,7 +66,7 @@ let redisClient = {
         });
 
         realClient.on('error', () => {});
-        realClient.on('connect', () => console.log('✅ Connected to Redis Cloud (cache only)'));
+        realClient.on('connect', () => console.log('✅ Connected to Redis Cloud   (cache only)'));
 
         await realClient.connect();
         redisClient = realClient;
